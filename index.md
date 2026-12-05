@@ -17,7 +17,7 @@ hide_title: true
 
 <div class="cards">
   <a class="card" href="{{ '/basics/' | relative_url }}"><strong>科普：这是什么病</strong>名字怎么来的、和常见的透明细胞肾癌有什么不同、为什么要做基因检测。</a>
-  <a class="card" href="{{ '/history/' | relative_url }}"><strong>研究历史</strong>从 1976 年被单独命名到今天，科学家一步步弄清了什么。</a>
+  <a class="card" href="{{ '/history/' | relative_url }}"><strong>研究历史</strong>从 1976 年第一项系统研究到 2026 年的最新试验，按时间线讲清楚科学家弄清了什么、哪些药成功了、哪些失败了。</a>
   <a class="card" href="{{ '/treatment/' | relative_url }}"><strong>治疗</strong>手术、靶向药、免疫药、放疗分别在什么时候用，副作用怎么应对。</a>
   <a class="card" href="{{ '/trials/' | relative_url }}"><strong>临床试验</strong>国内外正在招募、可能接受乳头状肾癌病友的试验。</a>
   <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，配中文字幕和可点击的中文全文（打不开 YouTube 也能读）。</a>
