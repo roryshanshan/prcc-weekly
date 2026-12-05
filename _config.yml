@@ -1,0 +1,14 @@
+title: 乳头状肾癌周报
+description: 用大白话讲乳头状肾细胞癌：科普、治疗、临床试验和每周研究进展。
+lang: zh-CN
+baseurl: /prcc-weekly
+url: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+permalink: /weekly/:year/:month/:day/:title/
+timezone: Asia/Shanghai
+exclude:
+  - README.md
+  - .gitignore

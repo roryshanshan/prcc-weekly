@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/' | relative_url }}">首页</a>
+        <a href="{{ '/weekly/' | relative_url }}">周报</a>
+        <a href="{{ '/papers/' | relative_url }}">论文速递</a>
+        <a href="{{ '/basics/' | relative_url }}">科普</a>
+        <a href="{{ '/history/' | relative_url }}">研究历史</a>
+        <a href="{{ '/treatment/' | relative_url }}">治疗</a>
+        <a href="{{ '/trials/' | relative_url }}">临床试验</a>
+        <a href="{{ '/videos/' | relative_url }}">视频</a>
+        <a href="{{ '/about/' | relative_url }}">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% if page.title and page.hide_title != true %}<h1>{{ page.title }}</h1>{% endif %}
+    {% if page.collection == 'posts' %}<p class="meta">发布于 {{ page.date | date: "%Y 年 %-m 月 %-d 日" }}</p>{% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>重要提醒：</strong>本站只做科普和信息整理，不能代替医生的诊断和治疗建议。任何用药、停药、换药，请先和主治医生商量。</p>
+      <p>内容来自公开的医学文献、临床试验登记网站和药企公告，每条都尽量注明出处。发现错误？欢迎在 GitHub 上提出。</p>
+    </div>
+  </footer>
+  {% if page.video_player %}<script src="{{ '/assets/js/subs.js' | relative_url }}"></script>{% endif %}
+</body>
+</html>

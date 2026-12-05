@@ -1,0 +1,79 @@
+/* 字号偏大、对比度高，方便老年读者 */
+:root {
+  --text: #1f2328;
+  --muted: #59636e;
+  --bg: #ffffff;
+  --soft: #f5f7f9;
+  --line: #d8dee4;
+  --accent: #0b6e66;
+  --accent-soft: #e3f3f1;
+  --warn: #9a3412;
+  --warn-soft: #fff4e5;
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.85;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+.site-header { background: var(--accent); color: #fff; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-top: 14px; padding-bottom: 14px; }
+.brand { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.site-header nav a { color: #fff; text-decoration: none; opacity: .92; }
+.site-header nav a:hover { text-decoration: underline; opacity: 1; }
+
+main { padding-top: 24px; padding-bottom: 40px; }
+h1 { font-size: 1.8rem; line-height: 1.4; margin: .4em 0 .6em; }
+h2 { font-size: 1.4rem; margin-top: 2em; padding-bottom: .3em; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.15rem; margin-top: 1.6em; }
+a { color: var(--accent); }
+.meta { color: var(--muted); margin: 0; }
+img, svg { max-width: 100%; height: auto; }
+
+table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .92rem; display: block; overflow-x: auto; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+th { background: var(--soft); white-space: nowrap; }
+
+blockquote { margin: 1em 0; padding: .6em 1em; background: var(--soft); border-left: 4px solid var(--accent); color: var(--text); }
+blockquote p { margin: .3em 0; }
+
+.box { padding: 14px 18px; border-radius: 10px; margin: 1.2em 0; background: var(--accent-soft); }
+.box.warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+.box p { margin: .4em 0; }
+
+figure { margin: 1.6em 0; text-align: center; }
+figcaption { color: var(--muted); font-size: .9rem; margin-top: .4em; }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.post-list .date { color: var(--muted); margin-right: 12px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 1.4em 0; }
+.card { display: block; padding: 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--text); }
+.card:hover { border-color: var(--accent); }
+.card strong { color: var(--accent); display: block; margin-bottom: 4px; font-size: 1.05rem; }
+
+/* 时间线 */
+.timeline { list-style: none; padding: 0; margin: 1.5em 0; border-left: 3px solid var(--accent); }
+.timeline li { position: relative; padding: 0 0 1.4em 22px; }
+.timeline li::before { content: ""; position: absolute; left: -9px; top: .55em; width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 3px solid var(--accent); }
+.timeline .year { font-weight: 700; color: var(--accent); font-size: 1.1rem; }
+.timeline .src { display: block; color: var(--muted); font-size: .85rem; }
+
+/* 视频 + 中文字幕 */
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.zh-sub { min-height: 4.2em; margin: 8px 0 0; padding: 10px 14px; background: #111; color: #fff; border-radius: 8px; font-size: 1.15rem; line-height: 1.6; text-align: center; }
+.transcript { max-height: 420px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; margin-top: 10px; font-size: .95rem; }
+.transcript p { margin: .3em 0; cursor: pointer; }
+.transcript p.on { background: var(--accent-soft); }
+.transcript .t { color: var(--muted); font-family: ui-monospace, Menlo, monospace; margin-right: 8px; font-size: .85rem; }
+
+.site-footer { background: var(--soft); color: var(--muted); font-size: .9rem; padding: 16px 0; border-top: 1px solid var(--line); }
+@media (max-width: 600px) { html { font-size: 17px; } h1 { font-size: 1.5rem; } }

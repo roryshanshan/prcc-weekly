@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="肾癌主要类型的大致比例">
+  <title>肾癌主要类型的大致比例</title>
+  <rect width="720" height="300" fill="#fff"/>
+  <text x="360" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2328">每 100 个肾癌病人里，大致是哪种类型？</text>
+  <!-- 100 个小方块，按大致比例上色：透明细胞约 75，乳头状约 15，嫌色约 5，其他约 5 -->
+  <!-- 10x10 方块：透明细胞 75，乳头状 15，嫌色 5，其他 5 -->
+  <g transform="translate(40,60)">
+    <g fill="#9fb8c8">
+      <rect x="0" y="0" width="200" height="140" rx="4"/>
+      <rect x="0" y="140" width="100" height="20" rx="4"/>
+    </g>
+    <g fill="#0b6e66">
+      <rect x="100" y="140" width="100" height="20" rx="4"/>
+      <rect x="0" y="160" width="200" height="20" rx="4"/>
+    </g>
+    <g fill="#e0a43a">
+      <rect x="0" y="180" width="100" height="20" rx="4"/>
+    </g>
+    <g fill="#c9cdd2">
+      <rect x="100" y="180" width="100" height="20" rx="4"/>
+    </g>
+    <!-- 网格线 -->
+    <g stroke="#fff" stroke-width="2">
+      <path d="M20 0V200M40 0V200M60 0V200M80 0V200M100 0V200M120 0V200M140 0V200M160 0V200M180 0V200"/>
+      <path d="M0 20H200M0 40H200M0 60H200M0 80H200M0 100H200M0 120H200M0 140H200M0 160H200M0 180H200"/>
+    </g>
+  </g>
+  <g font-size="18" fill="#1f2328">
+    <rect x="300" y="78" width="22" height="22" rx="4" fill="#9fb8c8"/>
+    <text x="334" y="96">透明细胞癌：约 70%–75%（最常见）</text>
+    <rect x="300" y="128" width="22" height="22" rx="4" fill="#0b6e66"/>
+    <text x="334" y="146" font-weight="700" fill="#0b6e66">乳头状肾癌：约 10%–15%（第二常见）</text>
+    <rect x="300" y="178" width="22" height="22" rx="4" fill="#e0a43a"/>
+    <text x="334" y="196">嫌色细胞癌：约 5%</text>
+    <rect x="300" y="228" width="22" height="22" rx="4" fill="#c9cdd2"/>
+    <text x="334" y="246">其他少见类型：合计约 5%</text>
+  </g>
+  <text x="360" y="288" text-anchor="middle" font-size="13" fill="#59636e">示意图，比例为文献中常见的大致范围，不同研究略有差异</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="乳头状肾癌治疗路线示意图">
+  <title>乳头状肾癌治疗大致路线</title>
+  <rect width="760" height="470" fill="#fff"/>
+  <text x="380" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2328">治疗大致路线（简化版）</text>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#59636e"/>
+    </marker>
+  </defs>
+  <g font-size="15" fill="#1f2328">
+    <!-- 起点 -->
+    <rect x="280" y="52" width="200" height="46" rx="10" fill="#1f2328"/>
+    <text x="380" y="81" text-anchor="middle" fill="#fff" font-weight="700">确诊乳头状肾癌</text>
+    <path d="M380 98 V118 H190 V138 M380 118 H570 V138" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#arr)"/>
+    <path d="M190 118 V138" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 早期 -->
+    <rect x="60" y="140" width="260" height="120" rx="12" fill="#e3f3f1"/>
+    <text x="190" y="168" text-anchor="middle" font-weight="700" font-size="17" fill="#0b6e66">早期：还没有转移</text>
+    <text x="190" y="196" text-anchor="middle">手术切除（部分或全部肾）</text>
+    <text x="190" y="220" text-anchor="middle">很小的肿瘤可先密切观察</text>
+    <text x="190" y="244" text-anchor="middle">术后定期复查 CT</text>
+
+    <!-- 晚期 -->
+    <rect x="440" y="140" width="260" height="120" rx="12" fill="#fff4e5"/>
+    <text x="570" y="168" text-anchor="middle" font-weight="700" font-size="17" fill="#9a3412">晚期：已经转移</text>
+    <text x="570" y="196" text-anchor="middle">以药物为主，控制病情</text>
+    <text x="570" y="220" text-anchor="middle">先做 FH 检测和基因检测</text>
+    <text x="570" y="244" text-anchor="middle">任何阶段都可考虑临床试验</text>
+    <path d="M570 260 V290" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 一线 -->
+    <rect x="390" y="292" width="360" height="74" rx="12" fill="#f5f7f9" stroke="#d8dee4"/>
+    <text x="570" y="318" text-anchor="middle" font-weight="700">第一种药（一线）常见选择</text>
+    <text x="570" y="344" text-anchor="middle" font-size="14">卡博替尼；或免疫药＋靶向药联合；或临床试验</text>
+    <path d="M570 366 V390" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 二线 -->
+    <rect x="390" y="392" width="360" height="60" rx="12" fill="#f5f7f9" stroke="#d8dee4"/>
+    <text x="570" y="418" text-anchor="middle" font-weight="700">病情进展后（二线及以后）</text>
+    <text x="570" y="440" text-anchor="middle" font-size="14">换一种之前没用过的药，如阿昔替尼等</text>
+
+    <!-- 放疗 -->
+    <rect x="60" y="300" width="290" height="140" rx="12" fill="#eef2ff"/>
+    <text x="205" y="328" text-anchor="middle" font-weight="700" fill="#3730a3">放疗：可以穿插在各阶段</text>
+    <text x="205" y="356" text-anchor="middle" font-size="14">只有少数几处转移时精准打击</text>
+    <text x="205" y="380" text-anchor="middle" font-size="14">缓解骨转移疼痛等症状</text>
+    <text x="205" y="404" text-anchor="middle" font-size="14">不能手术的肾脏肿瘤</text>
+    <text x="205" y="428" text-anchor="middle" font-size="13" fill="#59636e">和靶向药一起用时要听医生安排</text>
+  </g>
+  <text x="380" y="464" text-anchor="middle" font-size="12" fill="#59636e">示意图，具体方案以主治医生为准</text>
+</svg>

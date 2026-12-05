@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="乳头状结构示意图">
+  <title>为什么叫“乳头状”：显微镜下像一根根手指</title>
+  <rect width="720" height="320" fill="#fff"/>
+  <text x="360" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2328">为什么叫“乳头状”？显微镜下像一根根手指</text>
+  <!-- 底座 -->
+  <rect x="60" y="250" width="380" height="26" rx="6" fill="#f0d7dc"/>
+  <!-- 手指状突起：外层是肿瘤细胞，中间是细血管 -->
+  <g>
+    <path d="M90 252 C 90 150, 140 150, 140 252 Z" fill="#c7516c"/>
+    <path d="M108 252 C 108 185, 122 185, 122 252 Z" fill="#f6e3a8"/>
+    <path d="M160 252 C 160 100, 220 100, 220 252 Z" fill="#c7516c"/>
+    <path d="M181 252 C 181 140, 199 140, 199 252 Z" fill="#f6e3a8"/>
+    <path d="M240 252 C 240 125, 295 125, 295 252 Z" fill="#c7516c"/>
+    <path d="M259 252 C 259 165, 276 165, 276 252 Z" fill="#f6e3a8"/>
+    <path d="M315 252 C 315 85, 375 85, 375 252 Z" fill="#c7516c"/>
+    <path d="M336 252 C 336 125, 354 125, 354 252 Z" fill="#f6e3a8"/>
+    <path d="M385 252 C 385 170, 425 170, 425 252 Z" fill="#c7516c"/>
+    <path d="M399 252 C 399 200, 411 200, 411 252 Z" fill="#f6e3a8"/>
+  </g>
+  <!-- 细胞核小点 -->
+  <g fill="#7a2338">
+    <circle cx="165" cy="200" r="3"/><circle cx="170" cy="160" r="3"/><circle cx="190" cy="118" r="3"/><circle cx="212" cy="160" r="3"/><circle cx="216" cy="210" r="3"/>
+    <circle cx="320" cy="200" r="3"/><circle cx="326" cy="140" r="3"/><circle cx="345" cy="102" r="3"/><circle cx="366" cy="140" r="3"/><circle cx="371" cy="205" r="3"/>
+  </g>
+  <!-- 标注 -->
+  <g font-size="16" fill="#1f2328">
+    <line x1="352" y1="110" x2="480" y2="90" stroke="#59636e" stroke-width="1.5"/>
+    <circle cx="352" cy="110" r="4" fill="#59636e"/>
+    <text x="488" y="95">外面一层：肿瘤细胞</text>
+    <line x1="345" y1="190" x2="480" y2="160" stroke="#59636e" stroke-width="1.5"/>
+    <circle cx="345" cy="190" r="4" fill="#59636e"/>
+    <text x="488" y="165">中间的“芯”：细小血管</text>
+    <text x="488" y="185" font-size="14" fill="#59636e">（给肿瘤输送营养）</text>
+    <text x="488" y="235" font-size="15" fill="#59636e">病理医生在显微镜下看到这种</text>
+    <text x="488" y="257" font-size="15" fill="#59636e">“手指”样结构，就叫乳头状</text>
+  </g>
+  <text x="360" y="306" text-anchor="middle" font-size="13" fill="#59636e">示意图，非真实病理照片</text>
+</svg>

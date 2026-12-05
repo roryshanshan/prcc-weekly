@@ -1,0 +1,34 @@
+---
+layout: default
+title: 乳头状肾癌周报
+hide_title: true
+---
+
+# 乳头状肾癌周报
+
+**用大白话讲乳头状肾细胞癌（简称“乳头状肾癌”，英文 pRCC）。** 每周查一遍公开的医学文献和临床试验登记网站，把对病友有用的新进展翻译成看得懂的中文。
+
+<div class="box">
+<p><strong>这个网站适合谁看？</strong>被诊断为乳头状肾癌的病友和家属，想知道“这是什么病、能怎么治、最近有什么新药新试验”。</p>
+<p><strong>这个网站不能做什么？</strong>不能替代医生。每个人的病情不一样，看到的任何信息都请带去和主治医生讨论。</p>
+</div>
+
+## 从这里开始
+
+<div class="cards">
+  <a class="card" href="{{ '/basics/' | relative_url }}"><strong>科普：这是什么病</strong>名字怎么来的、和常见的透明细胞肾癌有什么不同、为什么要做基因检测。</a>
+  <a class="card" href="{{ '/history/' | relative_url }}"><strong>研究历史</strong>从 1976 年被单独命名到今天，科学家一步步弄清了什么。</a>
+  <a class="card" href="{{ '/treatment/' | relative_url }}"><strong>治疗</strong>手术、靶向药、免疫药、放疗分别在什么时候用，副作用怎么应对。</a>
+  <a class="card" href="{{ '/trials/' | relative_url }}"><strong>临床试验</strong>国内外正在招募、可能接受乳头状肾癌病友的试验。</a>
+  <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，中文字幕和全文翻译正在制作。</a>
+  <a class="card" href="{{ '/papers/' | relative_url }}"><strong>论文速递</strong>每周新发表的论文和会议摘要，标好证据强弱，用大白话解释。</a>
+  <a class="card" href="{{ '/weekly/' | relative_url }}"><strong>每周进展</strong>每周一更新，一期讲清楚这周有什么新消息。</a>
+</div>
+
+## 最新一期周报
+
+<ul class="post-list">
+{% for post in site.posts limit:5 %}
+  <li><span class="date">{{ post.date | date: "%Y-%m-%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
