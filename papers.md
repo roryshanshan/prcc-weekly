@@ -6,6 +6,8 @@ permalink: /papers/
 
 每周从 PubMed、Europe PMC 和大型肿瘤会议里挑出和乳头状肾癌有关的新研究，用大白话写成摘要。最新的在最上面。
 
+想先打基础？[经典论文]({{ '/classics/' | relative_url }})页整理了过去几十年 36 篇关键研究；各大指南的推荐见[指南怎么说]({{ '/guidelines/' | relative_url }})。
+
 <div class="box">
 <p><strong>怎么看“证据强度”：</strong></p>
 <p>🟢 <strong>较强</strong>：随机对照试验，有对照组，结论比较可靠。</p>

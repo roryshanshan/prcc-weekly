@@ -22,6 +22,8 @@ hide_title: true
   <a class="card" href="{{ '/trials/' | relative_url }}"><strong>临床试验</strong>国内外正在招募、可能接受乳头状肾癌病友的试验。</a>
   <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，配中文字幕和可点击的中文全文（打不开 YouTube 也能读）。</a>
   <a class="card" href="{{ '/papers/' | relative_url }}"><strong>论文速递</strong>每周新发表的论文和会议摘要，标好证据强弱，用大白话解释。</a>
+  <a class="card" href="{{ '/classics/' | relative_url }}"><strong>经典论文</strong>36 篇打基础的研究：从发现 MET、FH 基因到 PAPMET 等关键试验，逐篇讲清楚发现了什么、对病友意味着什么。</a>
+  <a class="card" href="{{ '/guidelines/' | relative_url }}"><strong>指南怎么说</strong>NCCN、ESMO（含亚洲版）、EAU 和国内共识对乳头状肾癌的推荐，放在一张表里对比。</a>
   <a class="card" href="{{ '/weekly/' | relative_url }}"><strong>每周进展</strong>每周一更新，一期讲清楚这周有什么新消息。</a>
 </div>
 
