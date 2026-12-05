@@ -20,7 +20,7 @@ hide_title: true
   <a class="card" href="{{ '/history/' | relative_url }}"><strong>研究历史</strong>从 1976 年被单独命名到今天，科学家一步步弄清了什么。</a>
   <a class="card" href="{{ '/treatment/' | relative_url }}"><strong>治疗</strong>手术、靶向药、免疫药、放疗分别在什么时候用，副作用怎么应对。</a>
   <a class="card" href="{{ '/trials/' | relative_url }}"><strong>临床试验</strong>国内外正在招募、可能接受乳头状肾癌病友的试验。</a>
-  <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，中文字幕和全文翻译正在制作。</a>
+  <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，配中文字幕和可点击的中文全文（打不开 YouTube 也能读）。</a>
   <a class="card" href="{{ '/papers/' | relative_url }}"><strong>论文速递</strong>每周新发表的论文和会议摘要，标好证据强弱，用大白话解释。</a>
   <a class="card" href="{{ '/weekly/' | relative_url }}"><strong>每周进展</strong>每周一更新，一期讲清楚这周有什么新消息。</a>
 </div>

@@ -2,23 +2,42 @@
 layout: default
 title: 科普视频
 permalink: /videos/
+video_player: true
 ---
 
 这里收集国外权威机构给病人做的乳头状肾癌科普视频。视频直接嵌入原作者在 YouTube 上的原片，不转载、不改动。
 
 <div class="box warn">
-<p><strong>中文字幕正在制作中。</strong>我们的做法是：在原视频下方同步显示我们翻译的中文字幕，并附上可点击跳转的完整中文文稿。字幕必须根据视频原文逐句翻译，绝不凭标题“编”内容。做好一个就放上来一个，周报里会通知。</p>
-<p>另外，YouTube 在中国大陆无法直接访问。字幕做好后，下面会附完整中文文稿，看不了视频也能读懂内容。</p>
+<p><strong>怎么看：</strong>点播放后，视频下方的黑条会同步显示我们翻译的中文字幕。下面还有完整的中文文稿，点任意一句，视频就跳到那里。字幕都是根据视频原文逐句翻译的，没有凭标题“编”内容。第 2、3 个视频的字幕正在翻译，做好就放上来。</p>
+<p>另外，YouTube 在中国大陆无法直接访问。看不了视频时，中文文稿也会显示，直接读就能了解内容。</p>
 </div>
 
 ## 1. 乳头状肾癌：从“一刀切”到个体化治疗
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eZETXzvnUeU" title="From One-Size-Fits-All to Personalized Care: The Future of Papillary RCC" allowfullscreen loading="lazy"></iframe></div>
+<div class="zh-player" data-video="eZETXzvnUeU" data-subs="{{ '/assets/subs/eZETXzvnUeU.zh.vtt' | relative_url }}">
+  <div class="video"><div class="video-holder"></div></div>
+  <div class="zh-sub"></div>
+  <details open><summary>中文全文（点击任意一句，视频跳到那里）</summary><div class="transcript"></div></details>
+</div>
 
 - **原标题：** From One-Size-Fits-All to Personalized Care: The Future of Papillary RCC
 - **发布机构：** KidneyCAN（美国肾癌病人公益组织）
+- **主讲：** Brad McGregor 医生，美国丹娜-法伯癌症研究所泌尿生殖肿瘤内科
 - **时长：** 约 5 分钟
-- **内容：** 专门讲乳头状肾癌，主题是治疗为什么正从“所有人用一样的药”走向“按肿瘤特点选药”。
+
+**要点：**
+
+1. 乳头状肾癌是透明细胞癌之外最常见的肾癌类型，但它本身也是“一大类”不同的肿瘤，背后的基因驱动各不相同。以前的“1 型 / 2 型”分法已经不用了。
+2. 早期（没有扩散）：和其他肾癌一样，以手术切除为主。目前有试验在研究术后加免疫治疗能否进一步降低复发。
+3. 晚期：PAPMET 试验确立了卡博替尼的标准治疗地位；同一试验中几种“专一”的 MET 抑制剂因无效提前停止，说明大多数乳头状肾癌并不是由 MET 单独驱动的。
+4. 免疫治疗加靶向药的“双药联合”在单臂试验里有效率超过一半，令人鼓舞；PAPMET2 等随机试验正在进一步验证。
+5. 未来方向是看基因选药，并让更多病人有机会参加临床试验。
+
+<div class="box warn" markdown="1">
+**【译注】**
+- 视频中提到的 **SAMETA 试验**（赛沃替尼＋度伐利尤单抗），2026 年已宣布**没有达到主要终点**，英国 NICE 也暂停了评估（[NICE 页面](https://www.nice.org.uk/guidance/indevelopment/gid-ta11670)）。详见[第 1 期周报]({{ '/weekly/2026/12/05/issue-1/' | relative_url }})。
+- 字幕根据视频的英文自动字幕逐句翻译。原字幕有几处语音识别不清，已在中文里标明“此处听不清”，没有猜测补全。
+</div>
 
 ## 2. 认识非透明细胞肾癌（面向病人的讲座）
 

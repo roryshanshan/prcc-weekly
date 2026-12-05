@@ -43,7 +43,12 @@
         list.appendChild(p);
         return p;
       });
-      pending.push({ id: id, holder: holder, cues: cues, rows: rows, subBox: subBox });
+      var item = { id: id, holder: holder, cues: cues, rows: rows, subBox: subBox, ready: false };
+      // 视频加载不了（比如在中国大陆打不开 YouTube）时，提示直接读文稿
+      setTimeout(function () {
+        if (!item.ready) subBox.textContent = '视频暂时无法加载，可以直接阅读下方的中文全文';
+      }, 8000);
+      pending.push(item);
       if (window.YT && window.YT.Player) start(pending.pop());
     });
   });
@@ -54,6 +59,8 @@
       playerVars: { rel: 0, cc_load_policy: 0 },
       events: {
         onReady: function () {
+          item.ready = true;
+          item.subBox.textContent = '';
           var last = -1;
           item.rows.forEach(function (row, i) {
             row.addEventListener('click', function () { player.seekTo(item.cues[i].start, true); player.playVideo(); });
