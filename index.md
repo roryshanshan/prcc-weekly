@@ -18,7 +18,10 @@ hide_title: true
 <div class="cards">
   <a class="card" href="{{ '/basics/' | relative_url }}"><strong>科普：这是什么病</strong>名字怎么来的、和常见的透明细胞肾癌有什么不同、为什么要做基因检测。</a>
   <a class="card" href="{{ '/history/' | relative_url }}"><strong>研究历史</strong>从 1976 年第一项系统研究到 2026 年的最新试验，按时间线讲清楚科学家弄清了什么、哪些药成功了、哪些失败了。</a>
-  <a class="card" href="{{ '/treatment/' | relative_url }}"><strong>治疗</strong>手术、靶向药、免疫药、放疗分别在什么时候用，副作用怎么应对。</a>
+  <a class="card" href="{{ '/treatment/' | relative_url }}"><strong>治疗</strong>早期手术和复查、晚期一线和二线用药（含试验数据、国内获批和医保情况）、放疗、副作用居家处理、药物相互作用、海外药合法途径。</a>
+  <a class="card" href="{{ '/guide/' | relative_url }}"><strong>就医指南</strong>确诊后先做什么：挂什么科、病理会诊、基因检测、多学科会诊、医保和异地就医、看病带什么。</a>
+  <a class="card" href="{{ '/faq/' | relative_url }}"><strong>常见问题</strong>26 个病友和家属常问的问题：能活多久、会不会遗传、能不能运动打疫苗、试验要不要花钱。</a>
+  <a class="card" href="{{ '/glossary/' | relative_url }}"><strong>名词解释</strong>病理报告、病历和论文里的专业词，用大白话解释。</a>
   <a class="card" href="{{ '/trials/' | relative_url }}"><strong>临床试验</strong>国内外正在招募、可能接受乳头状肾癌病友的试验。</a>
   <a class="card" href="{{ '/videos/' | relative_url }}"><strong>科普视频</strong>国外专家给病人讲解的视频，配中文字幕和可点击的中文全文（打不开 YouTube 也能读）。</a>
   <a class="card" href="{{ '/papers/' | relative_url }}"><strong>论文速递</strong>每周新发表的论文和会议摘要，标好证据强弱，用大白话解释。</a>
